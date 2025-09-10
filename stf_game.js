@@ -1030,7 +1030,7 @@ function showWinModal(winner) {
     const easterEggDivId = 'temerEasterEgg';
     let easterEggDiv = document.getElementById(easterEggDivId);
     if (easterEggDiv) easterEggDiv.remove();
-    if (winner.president === 'Michel Temer') {
+ /*   if (winner.president === 'Michel Temer') {
         easterEggDiv = document.createElement('div');
         easterEggDiv.id = easterEggDivId;
         easterEggDiv.style.display = 'flex';
@@ -1065,7 +1065,7 @@ function showWinModal(winner) {
         easterEggDiv.appendChild(esposaImg);
         // Adiciona ao modal
         winnerFace.parentNode.appendChild(easterEggDiv);
-    }
+    }*/ // desculpa elio :cry:
     // Toast de vitória
     showToastFeedback('Parabéns! Vitória de ' + winner.name + '!', true);
 }
