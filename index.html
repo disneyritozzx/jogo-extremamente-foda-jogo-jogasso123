@@ -137,7 +137,6 @@
                 <div class="col-md-8">
                     <div class="board-container">
                         <div id="board" class="board"></div>
-                        <div id="players" class="players"></div>
                     </div>
                 </div>
                 <div class="col-md-4">
@@ -194,7 +193,7 @@
             <div class="modal-dialog modal-dialog-centered">
                 <div class="modal-content p-4">
                     <h4>Sobre o Jogo</h4>
-                    <p>Jogo do STF é um quiz divertido para testar seus conhecimentos sobre o Supremo Tribunal Federal e a Constituição Brasileira. Avance no tabuleiro, responda perguntas e desafie seus amigos!</p>
+                    <p>Jogo do STF é um quiz divertido para testar seus conhecimentos sobre o Supremo Tribunal Federal e a Constituição Brasileira. Avance no tabuleiro, responda perguntas e desafie seus amigos!<br>(obs: com update recente suporta 7 jogadores)</p>
                     <button class="btn btn-secondary" onclick="closeAboutModal()">Fechar</button>
                 </div>
             </div>
@@ -204,10 +203,10 @@
                 <div class="modal-content p-4">
                     <h4>Créditos</h4>
                     <ul>
-                        <li>Dev: Yago</li>
-                        <li>Design: Booststrap(deslike)</li>
-                        <li>Imagens dos presidentes: Google e Wikipedia</li>
-                        <li>Confetti: <a href='https://www.kirilv.com/canvas-confetti/' target='_blank'>canvas-confetti</a></li>
+                        <li>Dev: egago 1B</li>
+                        <li>Design: Booststrap(🤢🤮)</li>
+                        <li>Imagens dos presidentes: Google e afins</li>
+                        <li>Confetti: <a href='https://www.kirilv.com/canvas-confetti/' target='_blank'>canvas-confetti</a><button class="botaoporra" onclick="launchConfetti()">confetti!!</button></li>
                     </ul>
                     <button class="btn btn-secondary" onclick="closeCreditsModal()">Fechar</button>
                 </div>
@@ -216,8 +215,35 @@
     </div>
 
     <div id="toastFeedback" class="toast-feedback d-none"></div>
-
+<script>
+function launchConfetti() {
+    if (window.confetti) {
+        confetti({
+            particleCount: 150,
+            spread: 90,
+            origin: { y: 0.6 }
+        });
+    } else {
+        // Fallback simples
+        const canvas = document.getElementById('confettiCanvas');
+        if (!canvas) return;
+        const ctx = canvas.getContext('2d');
+        canvas.style.zIndex = "999";
+        canvas.width = canvas.offsetWidth;
+        canvas.height = canvas.offsetHeight;
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+        for (let i = 0; i < 100; i++) {
+            ctx.beginPath();
+            ctx.arc(Math.random() * canvas.width, Math.random() * canvas.height, 6 + Math.random() * 8, 0, 2 * Math.PI);
+            ctx.fillStyle = `hsl(${Math.random() * 360}, 80%, 60%)`;
+            ctx.fill();
+        }
+        setTimeout(() => ctx.clearRect(0, 0, canvas.width, canvas.height), 2000);
+    }
+}
+</script>
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
     <script src="stf_game.js"></script>
 </body>
 </html>

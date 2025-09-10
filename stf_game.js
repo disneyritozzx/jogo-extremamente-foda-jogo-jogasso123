@@ -17,7 +17,12 @@ const playerColors = ['#dc3545', '#0d6efd', '#198754', '#ffc107'];
 const questions = [
     {
         question: "O que significa a sigla STF?",
-        options: ["Supremo Tribunal Federalista", "Supremo Tribunal Federal", "Sistema de Tribunal Federal", "Supremo Tribunal da Federação"],
+        options: [
+            "Supremo Tribunal Federalista",
+            "Supremo Tribunal Federal",
+            "Sistema de Tribunal Federal",
+            "Supremo Tribunal da Federação"
+        ],
         correctAnswer: "Supremo Tribunal Federal",
         difficulty: "Fácil"
     },
@@ -29,7 +34,12 @@ const questions = [
     },
     {
         question: "Qual é a principal função do STF?",
-        options: ["Criar leis", "Defender o presidente", "Julgar ações constitucionais", "Fiscalizar empresas"],
+        options: [
+            "Criar leis",
+            "Defender o presidente",
+            "Julgar ações constitucionais",
+            "Fiscalizar empresas"
+        ],
         correctAnswer: "Julgar ações constitucionais",
         difficulty: "Fácil"
     },
@@ -47,7 +57,12 @@ const questions = [
     },
     {
         question: "Quem nomeia os ministros do STF?",
-        options: ["Senado Federal", "Câmara dos Deputados", "Supremo Conselho Nacional", "Presidente da República"],
+        options: [
+            "Senado Federal",
+            "Câmara dos Deputados",
+            "Supremo Conselho Nacional",
+            "Presidente da República"
+        ],
         correctAnswer: "Presidente da República",
         difficulty: "Fácil"
     },
@@ -83,7 +98,12 @@ const questions = [
     },
     {
         question: "Qual Constituição criou oficialmente o STF?",
-        options: ["Constituição de 1824", "Constituição de 1946", "Constituição de 1891", "Constituição de 1988"],
+        options: [
+            "Constituição de 1824",
+            "Constituição de 1946",
+            "Constituição de 1891",
+            "Constituição de 1988"
+        ],
         correctAnswer: "Constituição de 1891",
         difficulty: "Fácil"
     },
@@ -128,233 +148,403 @@ const questions = [
         options: ["STJ", "STF", "TJ-SP", "CNJ"],
         correctAnswer: "STF",
         difficulty: "Fácil"
-    },
-    {
-        question: "O que é uma Ação Direta de Inconstitucionalidade (ADI)?",
-        options: ["Um tipo de apelação comum", "Um questionamento direto à constitucionalidade de uma norma", "Um recurso contra decisão do juiz", "Uma denúncia criminal"],
-        correctAnswer: "Um questionamento direto à constitucionalidade de uma norma",
-        difficulty: "Médio"
-    },
-    {
-        question: "O que é o controle de constitucionalidade?",
-        options: ["Controle de gastos públicos", "Verificação se uma lei fere a Constituição", "Controle de sentenças", "Revisão de provas"],
-        correctAnswer: "Verificação se uma lei fere a Constituição",
-        difficulty: "Médio"
-    },
-    {
-        question: "Qual a diferença entre o STF e o STJ?",
-        options: ["Nenhuma, são o mesmo órgão", "O STJ é superior ao STF", "O STF julga questões constitucionais e o STJ, legais", "O STJ é do Legislativo"],
-        correctAnswer: "O STF julga questões constitucionais e o STJ, legais",
-        difficulty: "Médio"
-    },
-    {
-        question: "O STF julga crimes comuns cometidos por deputados federais?",
-        options: ["Nunca", "Apenas crimes graves", "Sim, em função do foro privilegiado", "Só em crimes estaduais"],
-        correctAnswer: "Sim, em função do foro privilegiado",
-        difficulty: "Médio"
-    },
-    {
-        question: "Qual é o nome do prédio onde funciona o STF?",
-        options: ["Palácio do Congresso", "Palácio da Justiça", "Edifício Sede Supremo", "Tribunal Federal Central"],
-        correctAnswer: "Palácio da Justiça",
-        difficulty: "Médio"
-    },
-    {
-        question: "Qual é o quórum mínimo de ministros para decisões do plenário do STF?",
-        options: ["5", "7", "6", "10"],
-        correctAnswer: "6",
-        difficulty: "Médio"
-    },
-    {
-        question: "O que significa dizer que o STF tem jurisdição nacional?",
-        options: ["Atua apenas na capital", "Atua em crimes federais", "Atua em todo o território nacional", "Atua só em Brasília"],
-        correctAnswer: "Atua em todo o território nacional",
-        difficulty: "Médio"
-    },
-    {
-        question: "O que é o Plenário do STF?",
-        options: ["Um grupo de jurados", "Reunião dos 11 ministros para decisão conjunta", "Um salão do Senado", "A comissão jurídica do Congresso"],
-        correctAnswer: "Reunião dos 11 ministros para decisão conjunta",
-        difficulty: "Médio"
-    },
-    {
-        question: "O que é a súmula vinculante?",
-        options: ["Enunciado com interpretação obrigatória da Constituição", "Lei criada pelo STF", "Projeto de lei", "Ordem do presidente"],
-        correctAnswer: "Enunciado com interpretação obrigatória da Constituição",
-        difficulty: "Médio"
-    },
-    {
-        question: "Quem pode propor uma ADI?",
-        options: ["Qualquer cidadão", "Apenas advogados", "Entidades como partidos políticos e PGR", "Apenas deputados"],
-        correctAnswer: "Entidades como partidos políticos e PGR",
-        difficulty: "Médio"
-    },
-    {
-        question: "O que é o habeas corpus?",
-        options: ["Garantia contra prisão ilegal", "Tipo de processo civil", "Código Penal", "Ordem de prisão"],
-        correctAnswer: "Garantia contra prisão ilegal",
-        difficulty: "Médio"
-    },
-    {
-        question: "Qual é a função do relator no STF?",
-        options: ["Julgar sozinho", "Defender o réu", "Conduzir o processo e apresentar relatório e voto inicial", "Redigir a Constituição"],
-        correctAnswer: "Conduzir o processo e apresentar relatório e voto inicial",
-        difficulty: "Médio"
-    },
-    {
-        question: "Qual a diferença entre voto de relator e voto de revisor?",
-        options: ["Nenhuma", "O revisor sempre vence", "O relator apresenta primeiro, o revisor revisa e opina", "O relator julga, o revisor não vota"],
-        correctAnswer: "O relator apresenta primeiro, o revisor revisa e opina",
-        difficulty: "Médio"
-    },
-    {
-        question: "O que é o 'foro privilegiado'?",
-        options: ["Privilégio de pagar menos impostos", "Direito de falar no Congresso", "Direito de ser julgado por tribunal superior", "Direito de ter prioridade em concursos"],
-        correctAnswer: "Direito de ser julgado por tribunal superior",
-        difficulty: "Médio"
-    },
-    {
-        question: "Requisitos para ser ministro do STF:",
-        options: ["Ter mais de 50 anos", "Ter notável saber jurídico e reputação ilibada", "Ser político eleito", "Ser juiz de carreira"],
-        correctAnswer: "Ter notável saber jurídico e reputação ilibada",
-        difficulty: "Médio"
-    },
-    {
-        question: "O que é o princípio da separação dos Poderes?",
-        options: ["Divisão entre estado e religião", "Independência entre Executivo, Legislativo e Judiciário", "Separação entre estados", "Separação entre homens e mulheres no governo"],
-        correctAnswer: "Independência entre Executivo, Legislativo e Judiciário",
-        difficulty: "Médio"
-    },
-    {
-        question: "O que significa 'ativismo judicial'?",
-        options: ["Juízes fazendo campanha política", "Juízes interpretando além da letra da lei", "Participação de juízes em protestos", "Férias do Judiciário"],
-        correctAnswer: "Juízes interpretando além da letra da lei",
-        difficulty: "Médio"
-    },
-    {
-        question: "O que acontece quando o STF declara uma lei como inconstitucional?",
-        options: ["A lei é modificada", "A lei vai ao Senado", "A lei deixa de ter validade", "Nada acontece"],
-        correctAnswer: "A lei deixa de ter validade",
-        difficulty: "Médio"
-    },
-    {
-        question: "O que é a presunção de inocência?",
-        options: ["Direito do juiz", "Todos são inocentes até prova em contrário", "Lei que protege políticos", "Teoria da defesa criminal"],
-        correctAnswer: "Todos são inocentes até prova em contrário",
-        difficulty: "Médio"
-    },
-    {
-        question: "Um ministro do STF pode ser destituído?",
-        options: ["Sim, por impeachment no Senado", "Não, é vitalício", "Apenas pelo presidente", "Apenas pela Câmara"],
-        correctAnswer: "Sim, por impeachment no Senado",
-        difficulty: "Médio"
-    },
-    {
-        question: "O que é o controle difuso de constitucionalidade?",
-        options: ["Controle feito só pelo STF", "Controle exercido por qualquer juiz em caso concreto", "Controle feito pelo Congresso", "Revisão automática de leis"],
-        correctAnswer: "Controle exercido por qualquer juiz em caso concreto",
-        difficulty: "Difícil"
-    },
+    },    
+        {
+            question: "O que é uma Ação Direta de Inconstitucionalidade (ADI)?",
+            options: [
+                "Um tipo de apelação comum",
+                "Um questionamento direto sobre a constitucionalidade de uma norma",
+                "Um recurso contra decisão de juiz de primeira instância",
+                "Uma denúncia criminal formal"
+            ],
+            correctAnswer: "Um questionamento direto sobre a constitucionalidade de uma norma",
+            difficulty: "Médio"
+        },
+        {
+            question: "O que é o controle de constitucionalidade?",
+            options: [
+                "Fiscalização dos gastos públicos",
+                "Verificação se uma lei ou norma viola a Constituição",
+                "Controle das sentenças de juízes federais",
+                "Revisão de provas em processos judiciais"
+            ],
+            correctAnswer: "Verificação se uma lei ou norma viola a Constituição",
+            difficulty: "Médio"
+        },
+        {
+            question: "Qual a diferença entre o STF e o STJ?",
+            options: [
+                "Nenhuma, ambos julgam qualquer tipo de questão",
+                "O STJ é superior ao STF",
+                "O STF julga questões constitucionais e o STJ, questões infraconstitucionais",
+                "O STJ pertence ao Poder Legislativo"
+            ],
+            correctAnswer: "O STF julga questões constitucionais e o STJ, questões infraconstitucionais",
+            difficulty: "Médio"
+        },
+        {
+            question: "O STF julga crimes comuns cometidos por deputados federais?",
+            options: [
+                "Nunca julga esse tipo de crime",
+                "Apenas julga crimes considerados graves",
+                "Sim, em razão do foro privilegiado",
+                "Só julga crimes ocorridos em território estadual"
+            ],
+            correctAnswer: "Sim, em razão do foro privilegiado",
+            difficulty: "Médio"
+        },
+        {
+            question: "Qual é o nome do prédio onde funciona o STF?",
+            options: [
+                "Palácio do Congresso Nacional",
+                "Palácio da Justiça",
+                "Edifício Sede do Supremo",
+                "Tribunal Federal Central"
+            ],
+            correctAnswer: "Palácio da Justiça",
+            difficulty: "Médio"
+        },
+        {
+            question: "Qual é o quórum mínimo de ministros para decisões do plenário do STF?",
+            options: [
+                "5 ministros",
+                "7 ministros",
+                "6 ministros",
+                "10 ministros"
+            ],
+            correctAnswer: "6 ministros",
+            difficulty: "Médio"
+        },
+        {
+            question: "O que significa dizer que o STF tem jurisdição nacional?",
+            options: [
+                "Atua apenas na capital federal",
+                "Atua apenas em crimes federais",
+                "Atua em todo o território nacional",
+                "Atua somente em Brasília"
+            ],
+            correctAnswer: "Atua em todo o território nacional",
+            difficulty: "Médio"
+        },
+        {
+            question: "O que é o Plenário do STF?",
+            options: [
+                "Um grupo de jurados designados para julgar processos",
+                "Reunião dos 11 ministros para decisão conjunta",
+                "Um salão do Senado Federal",
+                "Comissão jurídica do Congresso Nacional"
+            ],
+            correctAnswer: "Reunião dos 11 ministros para decisão conjunta",
+            difficulty: "Médio"
+        },
+        {
+            question: "O que é a súmula vinculante?",
+            options: [
+                "Enunciado cuja interpretação deve ser obrigatoriamente seguida pelos tribunais",
+                "Lei criada diretamente pelo STF",
+                "Projeto de lei aprovado pelo Congresso",
+                "Ordem administrativa do presidente do STF"
+            ],
+            correctAnswer: "Enunciado cuja interpretação deve ser obrigatoriamente seguida pelos tribunais",
+            difficulty: "Médio"
+        },
+        {
+            question: "Quem pode propor uma ADI?",
+            options: [
+                "Qualquer cidadão brasileiro",
+                "Somente advogados registrados na OAB",
+                "Entidades como partidos políticos e o Procurador-Geral da República",
+                "Apenas deputados federais"
+            ],
+            correctAnswer: "Entidades como partidos políticos e o Procurador-Geral da República",
+            difficulty: "Médio"
+        },
+        {
+            question: "O que é o habeas corpus?",
+            options: [
+                "Garantia contra prisão ilegal ou arbitrária",
+                "Tipo de processo civil comum",
+                "Código penal aplicável a crimes graves",
+                "Ordem de prisão emitida pelo juiz"
+            ],
+            correctAnswer: "Garantia contra prisão ilegal ou arbitrária",
+            difficulty: "Médio"
+        },
+        {
+            question: "Qual é a função do relator no STF?",
+            options: [
+                "Julgar sozinho todas as ações",
+                "Defender o réu no processo",
+                "Conduzir o processo e apresentar relatório e voto inicial",
+                "Redigir propostas de lei para o Congresso"
+            ],
+            correctAnswer: "Conduzir o processo e apresentar relatório e voto inicial",
+            difficulty: "Médio"
+        },
+        {
+            question: "Qual a diferença entre voto de relator e voto de revisor?",
+            options: [
+                "Não há diferença entre eles",
+                "O revisor sempre prevalece sobre o relator",
+                "O relator apresenta primeiro e o revisor revisa e opina",
+                "O relator julga sozinho e o revisor não participa"
+            ],
+            correctAnswer: "O relator apresenta primeiro e o revisor revisa e opina",
+            difficulty: "Médio"
+        },
+        {
+            question: "O que é o 'foro privilegiado'?",
+            options: [
+                "Privilégio de pagar menos impostos",
+                "Direito de falar no Congresso Nacional",
+                "Direito de ser julgado por tribunal superior",
+                "Prioridade em concursos públicos"
+            ],
+            correctAnswer: "Direito de ser julgado por tribunal superior",
+            difficulty: "Médio"
+        },
+        {
+            question: "Requisitos para ser ministro do STF:",
+            options: [
+                "Ter mais de 50 anos de idade",
+                "Possuir notável saber jurídico e reputação ilibada",
+                "Ser político eleito pelo povo",
+                "Ser juiz de carreira"
+            ],
+            correctAnswer: "Possuir notável saber jurídico e reputação ilibada",
+            difficulty: "Médio"
+        },
+        {
+            question: "O que é o princípio da separação dos Poderes?",
+            options: [
+                "Divisão entre estado e religião",
+                "Independência entre Executivo, Legislativo e Judiciário",
+                "Separação entre estados da federação",
+                "Separação entre homens e mulheres no governo"
+            ],
+            correctAnswer: "Independência entre Executivo, Legislativo e Judiciário",
+            difficulty: "Médio"
+        },
+        {
+            question: "O que significa 'ativismo judicial'?",
+            options: [
+                "Juízes fazendo campanha política",
+                "Juízes interpretando além da letra da lei",
+                "Participação de juízes em protestos públicos",
+                "Férias prolongadas do Judiciário"
+            ],
+            correctAnswer: "Juízes interpretando além da letra da lei",
+            difficulty: "Médio"
+        },
+        {
+            question: "O que acontece quando o STF declara uma lei como inconstitucional?",
+            options: [
+                "A lei é modificada pelo Congresso",
+                "A lei é enviada para revisão legislativa",
+                "A lei deixa de ter validade",
+                "Nada acontece, a lei continua valendo"
+            ],
+            correctAnswer: "A lei deixa de ter validade",
+            difficulty: "Médio"
+        },
+        {
+            question: "O que é a presunção de inocência?",
+            options: [
+                "Direito do juiz de julgar com liberdade",
+                "Todos são inocentes até prova em contrário",
+                "Lei que protege políticos de investigação",
+                "Teoria usada exclusivamente na defesa criminal"
+            ],
+            correctAnswer: "Todos são inocentes até prova em contrário",
+            difficulty: "Médio"
+        },
+        {
+            question: "Um ministro do STF pode ser destituído?",
+            options: [
+                "Sim, por impeachment aprovado no Senado",
+                "Não, é vitalício sem possibilidade de remoção",
+                "Apenas pelo presidente da República",
+                "Apenas pela Câmara dos Deputados"
+            ],
+            correctAnswer: "Sim, por impeachment aprovado no Senado",
+            difficulty: "Médio"
+        },
+        {
+            question: "O que é o controle difuso de constitucionalidade?",
+            options: [
+                "Controle realizado exclusivamente pelo STF",
+                "Controle exercido por qualquer juiz em casos concretos",
+                "Controle feito pelo Congresso Nacional",
+                "Revisão automática de todas as leis federais"
+            ],
+            correctAnswer: "Controle exercido por qualquer juiz em casos concretos",
+            difficulty: "Difícil"
+        },        
     {
         question: "O que é o controle concentrado de constitucionalidade?",
-        options: ["Feito por promotores", "Julgamento centralizado no STF", "Controle das comissões do Congresso", "Feito pelo STJ"],
-        correctAnswer: "Julgamento centralizado no STF",
+        options: [
+            "Procedimento feito por promotores de justiça",
+            "Julgamento centralizado no STF sobre validade da lei",
+            "Controle exercido pelas comissões do Congresso Nacional",
+            "Análise feita exclusivamente pelo STJ"
+        ],
+        correctAnswer: "Julgamento centralizado no STF sobre validade da lei",
         difficulty: "Difícil"
     },
     {
         question: "O que é a ADPF?",
-        options: ["Ação de defesa da família pública", "Arguição de Descumprimento de Preceito Fundamental", "Ação Direta Popular Federal", "Ação de Defesa do Patrimônio Federal"],
+        options: [
+            "Ação de Defesa da Família Pública",
+            "Arguição de Descumprimento de Preceito Fundamental",
+            "Ação Direta Popular Federal",
+            "Ação de Defesa do Patrimônio Federal"
+        ],
         correctAnswer: "Arguição de Descumprimento de Preceito Fundamental",
         difficulty: "Difícil"
     },
     {
         question: "Em que casos o STF atua como tribunal penal?",
-        options: ["Em qualquer crime", "Para julgar altas autoridades com foro privilegiado", "Apenas crimes federais", "Jamais atua como tribunal penal"],
+        options: [
+            "Em qualquer tipo de crime comum",
+            "Para julgar altas autoridades com foro privilegiado",
+            "Somente em crimes federais de grande repercussão",
+            "Jamais exerce função de tribunal penal"
+        ],
         correctAnswer: "Para julgar altas autoridades com foro privilegiado",
         difficulty: "Difícil"
     },
     {
         question: "O que é o Recurso Extraordinário?",
-        options: ["Pedido ao STJ", "Pedido ao Congresso", "Recurso ao STF sobre violação constitucional", "Recurso contra prisões"],
-        correctAnswer: "Recurso ao STF sobre violação constitucional",
+        options: [
+            "Pedido encaminhado ao STJ em casos federais",
+            "Pedido protocolado diretamente no Congresso",
+            "Recurso ao STF em caso de violação constitucional",
+            "Recurso automático contra prisões decretadas"
+        ],
+        correctAnswer: "Recurso ao STF em caso de violação constitucional",
         difficulty: "Difícil"
     },
     {
         question: "Efeitos de decisão do STF em ADI?",
-        options: ["A lei perde validade imediatamente", "A lei é enviada ao Congresso", "A lei é suspensa por um ano", "A lei passa a ser opcional"],
-        correctAnswer: "A lei perde validade imediatamente",
+        options: [
+            "A lei declarada inconstitucional perde validade de imediato",
+            "A lei é devolvida ao Congresso para nova votação",
+            "A lei fica suspensa apenas por um ano",
+            "A lei torna-se de aplicação opcional pelo governo"
+        ],
+        correctAnswer: "A lei declarada inconstitucional perde validade de imediato",
         difficulty: "Difícil"
     },
     {
         question: "O que é modulação de efeitos?",
-        options: ["Julgamento parcial", "Suspensão de lei", "STF define a partir de quando sua decisão valerá", "Suspensão de ministros"],
-        correctAnswer: "STF define a partir de quando sua decisão valerá",
+        options: [
+            "Forma de julgamento parcial de uma ação",
+            "Medida de suspensão automática de uma lei",
+            "Decisão do STF sobre a partir de quando sua decisão valerá",
+            "Procedimento de afastamento de ministros"
+        ],
+        correctAnswer: "Decisão do STF sobre a partir de quando sua decisão valerá",
         difficulty: "Difícil"
     },
     {
         question: "O que é repercussão geral?",
-        options: ["Relevância do tema para todo o país", "Tema polêmico na TV", "Questão eleitoral", "Recurso negado"],
-        correctAnswer: "Relevância do tema para todo o país",
+        options: [
+            "Reconhecimento da relevância do tema para todo o país",
+            "Questão polêmica amplamente debatida na TV",
+            "Tema relacionado exclusivamente às eleições",
+            "Decisão do STF em negar recursos automaticamente"
+        ],
+        correctAnswer: "Reconhecimento da relevância do tema para todo o país",
         difficulty: "Difícil"
     },
     {
         question: "O que é o princípio da colegialidade?",
-        options: ["Cada ministro vota em segredo", "O presidente do STF decide tudo", "Decisões devem ser coletivas no plenário", "Os votos são revistos por deputados"],
-        correctAnswer: "Decisões devem ser coletivas no plenário",
+        options: [
+            "Situação em que cada ministro vota em segredo",
+            "Autoridade do presidente do STF para decidir sozinho",
+            "Obrigação de que decisões sejam coletivas em plenário",
+            "Revisão de votos feita diretamente por deputados"
+        ],
+        correctAnswer: "Obrigação de que decisões sejam coletivas em plenário",
         difficulty: "Difícil"
     },
     {
         question: "Como funciona a sabatina de um ministro indicado?",
-        options: ["Por votação popular", "Audiência pública no Senado Federal", "Decisão do STF", "Nomeação direta"],
-        correctAnswer: "Audiência pública no Senado Federal",
+        options: [
+            "Processo de escolha por votação popular",
+            "Audiência pública realizada no Senado Federal",
+            "Decisão final tomada pelo próprio STF",
+            "Nomeação direta feita pelo presidente"
+        ],
+        correctAnswer: "Audiência pública realizada no Senado Federal",
         difficulty: "Difícil"
-    },
+    },    
     {
         question: "Papel do Senado na nomeação de ministros?",
-        options: ["Nomeia diretamente", "Aprova ou rejeita indicação do presidente", "Faz campanha", "Não tem papel"],
-        correctAnswer: "Aprova ou rejeita indicação do presidente",
+        options: [
+            "Nomeia diretamente os ministros",
+            "Aprova ou rejeita a indicação feita pelo presidente",
+            "Sugere nomes para o presidente escolher",
+            "Não exerce qualquer papel no processo"
+        ],
+        correctAnswer: "Aprova ou rejeita a indicação feita pelo presidente",
         difficulty: "Difícil"
     },
     {
         question: "Quem foi o primeiro presidente do STF?",
-        options: ["José Antônio Pimenta Bueno", "Rui Barbosa", "Joaquim Barbosa", "Teori Zavascki"],
+        options: [
+            "José Antônio Pimenta Bueno",
+            "Rui Barbosa, considerado o 'pai da Constituição'",
+            "Joaquim Barbosa, primeiro presidente negro do STF",
+            "Teori Zavascki, indicado em 2012"
+        ],
         correctAnswer: "José Antônio Pimenta Bueno",
         difficulty: "Difícil"
     },
     {
         question: "O que é órgão contramajoritário?",
-        options: ["Que representa a maioria", "Que defende partidos", "Atua contra vontades da maioria para proteger direitos fundamentais", "Que decide em eleições"],
-        correctAnswer: "Atua contra vontades da maioria para proteger direitos fundamentais",
+        options: [
+            "Que expressa diretamente a vontade da maioria",
+            "Que atua na defesa dos interesses partidários",
+            "Que limita a maioria para garantir direitos fundamentais",
+            "Que intervém em disputas eleitorais nacionais"
+        ],
+        correctAnswer: "Que limita a maioria para garantir direitos fundamentais",
         difficulty: "Difícil"
-    },
+    },    
     {
         question: "O STF pode legislar?",
-        options: ["Sim", "Não, mas pode interpretar leis e indicar mudanças necessárias", "Apenas no recesso", "Sempre que quiser"],
-        correctAnswer: "Não, mas pode interpretar leis e indicar mudanças necessárias",
+        options: [
+            "Sim, em casos de omissão do Congresso",
+            "Não, apenas interpreta a lei e aponta ajustes necessários",
+            "Apenas durante o recesso parlamentar",
+            "Sempre que julgar conveniente"
+        ],
+        correctAnswer: "Não, apenas interpreta a lei e aponta ajustes necessários",
         difficulty: "Difícil"
     },
     {
         question: "O que são votos vencidos?",
-        options: ["Votos dos ministros aposentados", "Votos de ministros que ficaram em minoria", "Votos do relator", "Votos do presidente"],
+        options: ["Votos dados por ministros aposentados", "Votos de ministros que ficaram em minoria", "Votos apresentados pelo relator do caso", "Votos registrados pelo presidente do tribunal"],
         correctAnswer: "Votos de ministros que ficaram em minoria",
-        difficulty: "Difícil"
+        difficulty: "Difícil"   
     },
     {
         question: "Como o STF interfere na jurisprudência?",
-        options: ["Criando leis", "Proibindo recursos", "Uniformizando a interpretação da Constituição", "Revogando códigos"],
-        correctAnswer: "Uniformizando a interpretação da Constituição",
+        options: ["Criando leis", "Proibindo recursos", "Interpretando a Constituição", "Revogando códigos"],
+        correctAnswer: "Interpretando a Constituição",
         difficulty: "Difícil"
     },
     {
         question: "O que são direitos fundamentais?",
-        options: ["Direitos do governo", "Direitos básicos garantidos pela Constituição", "Direitos dos empresários", "Direitos da ONU"],
+        options: ["Direitos básicos do governo", "Direitos básicos garantidos pela Constituição", "Direitos básicos dos empresários", "Direitos da ONU"],
         correctAnswer: "Direitos básicos garantidos pela Constituição",
         difficulty: "Difícil"
     },
     {
         question: "Função contramajoritária do STF:",
-        options: ["Defender o governo", "Proteger minorias contra decisões populares injustas", "Votar com maioria", "Atuar no Congresso"],
-        correctAnswer: "Proteger minorias contra decisões populares injustas",
+        options: ["Defender o governo", "Proteger minorias", "Votar com maioria", "Atuar no Congresso"],
+        correctAnswer: "Proteger minorias",
         difficulty: "Difícil"
     },
     {
@@ -383,8 +573,8 @@ const questions = [
     },
     {
         question: "Quem pode propor uma Ação Direta de Inconstitucionalidade (ADI)?",
-        options: ["Qualquer cidadão", "Apenas o presidente", "Entidades como partidos políticos e PGR", "Apenas deputados"],
-        correctAnswer: "Entidades como partidos políticos e PGR",
+        options: ["Qualquer cidadão", "Apenas o presidente", "Partidos políticos e PGR", "Apenas deputados"],
+        correctAnswer: "Partidos políticos e PGR",
         difficulty: "Médio"
     },
     {
@@ -413,7 +603,6 @@ const questions = [
     },
 ];
 
-// Rule questions for cell 100
 const ruleQuestions = [
     {
         question: 'Qual é a Regra 1?',
@@ -775,7 +964,7 @@ function rollDice() {
 }
 
 function getDiceFace(number) {
-    // Each array is a 3x3 grid, 1 = dot, 0 = empty
+    // bizarro porque eu fiz isso
     const patterns = {
         1: [
             0,0,0,
@@ -832,7 +1021,11 @@ function showQuestion(diceResult, isRuleQuestion = false) {
         shuffled.forEach(option => {
             const button = document.createElement('button');
             button.className = 'option';
-            button.textContent = option;
+            const span = document.createElement('span');
+            span.className = 'option-text';
+            span.textContent = option;
+            span.title = option; // tooltip com texto completo
+            button.appendChild(span);
             button.onclick = () => {
                 // Disable all options after selection
                 const allOptions = document.querySelectorAll('.option');
@@ -859,6 +1052,7 @@ function showQuestion(diceResult, isRuleQuestion = false) {
         });
         questionCard.classList.remove('d-none');
         questionCard.classList.add('fade-in');
+        setTimeout(equalizeOptionHeights, 0);
         return;
     }
 
@@ -883,7 +1077,11 @@ function showQuestion(diceResult, isRuleQuestion = false) {
     question.options.forEach((option, index) => {
         const button = document.createElement('button');
         button.className = 'option';
-        button.textContent = option;
+        const span = document.createElement('span');
+        span.className = 'option-text';
+        span.textContent = option;
+        span.title = option;
+        button.appendChild(span);
         button.onclick = () => {
             // Disable all options after selection
             const allOptions = document.querySelectorAll('.option');
@@ -914,7 +1112,25 @@ function showQuestion(diceResult, isRuleQuestion = false) {
 
     questionCard.classList.remove('d-none');
     questionCard.classList.add('fade-in');
+    setTimeout(equalizeOptionHeights, 0);
 }
+
+// Deixa todas as opções com a mesma altura da maior
+function equalizeOptionHeights() {
+    const optionNodes = Array.from(document.querySelectorAll('#options .option'));
+    if (!optionNodes.length) return;
+    optionNodes.forEach(btn => { btn.style.minHeight = ''; });
+    let max = 0;
+    optionNodes.forEach(btn => { max = Math.max(max, btn.getBoundingClientRect().height); });
+    optionNodes.forEach(btn => { btn.style.minHeight = max + 'px'; });
+}
+
+// Recalcula ao redimensionar janela
+window.addEventListener('resize', () => {
+    if (!document.getElementById('questionCard').classList.contains('d-none')) {
+        equalizeOptionHeights();
+    }
+});
 
 function checkAnswer(selected, correct, diceResult) {
     const currentPlayer = gameState.players[gameState.currentPlayerIndex];
